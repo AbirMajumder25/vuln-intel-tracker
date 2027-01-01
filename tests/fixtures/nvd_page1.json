@@ -1,0 +1,129 @@
+{
+ "resultsPerPage": 3,
+ "startIndex": 0,
+ "totalResults": 5,
+ "format": "NVD_CVE",
+ "version": "2.0",
+ "vulnerabilities": [
+  {
+   "cve": {
+    "id": "CVE-2099-0001",
+    "published": "2026-12-20T10:00:00.000",
+    "lastModified": "2026-12-29T08:00:00.000",
+    "vulnStatus": "Analyzed",
+    "descriptions": [
+     {
+      "lang": "es",
+      "value": "Vulnerabilidad de ejemplo"
+     },
+     {
+      "lang": "en",
+      "value": "Sample vulnerability 1 (test fixture)."
+     }
+    ],
+    "metrics": {
+     "cvssMetricV31": [
+      {
+       "source": "vendor@example.com",
+       "type": "Secondary",
+       "cvssData": {
+        "version": "3.1",
+        "baseScore": 8.8,
+        "baseSeverity": "MEDIUM"
+       }
+      },
+      {
+       "source": "nvd@nist.gov",
+       "type": "Primary",
+       "cvssData": {
+        "version": "3.1",
+        "baseScore": 9.8,
+        "baseSeverity": "CRITICAL"
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "cve": {
+    "id": "CVE-2099-0002",
+    "published": "2026-12-20T10:00:00.000",
+    "lastModified": "2026-12-29T08:00:00.000",
+    "vulnStatus": "Analyzed",
+    "descriptions": [
+     {
+      "lang": "es",
+      "value": "Vulnerabilidad de ejemplo"
+     },
+     {
+      "lang": "en",
+      "value": "Sample vulnerability 2 (test fixture)."
+     }
+    ],
+    "metrics": {
+     "cvssMetricV31": [
+      {
+       "source": "vendor@example.com",
+       "type": "Secondary",
+       "cvssData": {
+        "version": "3.1",
+        "baseScore": 6.5,
+        "baseSeverity": "MEDIUM"
+       }
+      },
+      {
+       "source": "nvd@nist.gov",
+       "type": "Primary",
+       "cvssData": {
+        "version": "3.1",
+        "baseScore": 7.5,
+        "baseSeverity": "HIGH"
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "cve": {
+    "id": "CVE-2099-0003",
+    "published": "2026-12-20T10:00:00.000",
+    "lastModified": "2026-12-29T08:00:00.000",
+    "vulnStatus": "Analyzed",
+    "descriptions": [
+     {
+      "lang": "es",
+      "value": "Vulnerabilidad de ejemplo"
+     },
+     {
+      "lang": "en",
+      "value": "Sample vulnerability 3 (test fixture)."
+     }
+    ],
+    "metrics": {
+     "cvssMetricV31": [
+      {
+       "source": "vendor@example.com",
+       "type": "Secondary",
+       "cvssData": {
+        "version": "3.1",
+        "baseScore": 4.3,
+        "baseSeverity": "MEDIUM"
+       }
+      },
+      {
+       "source": "nvd@nist.gov",
+       "type": "Primary",
+       "cvssData": {
+        "version": "3.1",
+        "baseScore": 5.3,
+        "baseSeverity": "MEDIUM"
+       }
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

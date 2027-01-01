@@ -1,0 +1,59 @@
+{
+ "resultsPerPage": 2,
+ "startIndex": 3,
+ "totalResults": 5,
+ "format": "NVD_CVE",
+ "version": "2.0",
+ "vulnerabilities": [
+  {
+   "cve": {
+    "id": "CVE-2099-0004",
+    "published": "2026-12-20T10:00:00.000",
+    "lastModified": "2026-12-29T08:00:00.000",
+    "vulnStatus": "Analyzed",
+    "descriptions": [
+     {
+      "lang": "es",
+      "value": "Vulnerabilidad de ejemplo"
+     },
+     {
+      "lang": "en",
+      "value": "Sample vulnerability 4 (test fixture)."
+     }
+    ],
+    "metrics": {
+     "cvssMetricV40": [
+      {
+       "source": "nvd@nist.gov",
+       "type": "Primary",
+       "cvssData": {
+        "version": "4.0",
+        "baseScore": 9.3,
+        "baseSeverity": "CRITICAL"
+       }
+      }
+     ]
+    }
+   }
+  },
+  {
+   "cve": {
+    "id": "CVE-2099-0005",
+    "published": "2026-12-20T10:00:00.000",
+    "lastModified": "2026-12-29T08:00:00.000",
+    "vulnStatus": "Awaiting Analysis",
+    "descriptions": [
+     {
+      "lang": "es",
+      "value": "Vulnerabilidad de ejemplo"
+     },
+     {
+      "lang": "en",
+      "value": "Sample vulnerability 5 (test fixture)."
+     }
+    ],
+    "metrics": {}
+   }
+  }
+ ]
+}
